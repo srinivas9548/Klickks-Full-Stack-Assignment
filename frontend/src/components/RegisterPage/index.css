@@ -1,0 +1,112 @@
+.signup-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.signup-page-card {
+    background: #2d3748;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 380px;
+    border: 1px solid #334155;
+    color: #f8fafc;
+    box-shadow: 0 12px 30px #00000066;
+}
+
+@media screen and (min-width: 768px) {
+    .signup-page-card {
+        max-width: 400px;
+    }
+}
+
+.signup-page-heading {
+    font-size: 24px;
+    font-weight: 600;
+    color: #f1f5f9;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.signup-page-suggestion {
+    align-self: flex-start;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.text-link {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    color: #0ea5e9;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.label-input-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.label-element {
+    font-size: 12px;
+    font-weight: 500;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+}
+
+.input-element {
+    font-size: 16px;
+    padding: 10px 14px;
+    border-radius: 5px;
+    background-color: #334155;
+    border: 1px solid #475569;
+    color: #f8fafc;
+    outline: none;
+}
+
+.input-element::placeholder {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+.input-element:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 5px #6a11cb4d;
+}
+
+.signup-button {
+    font-size: 16px;
+    color: #fff;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 10px;
+    height: 45px;
+    margin: 20px 0px;
+    font-weight: 600;
+}
+
+.signup-button:hover {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.error-message {
+    color: #f87171;
+    font-size: 13px;
+    text-align: center;
+}
